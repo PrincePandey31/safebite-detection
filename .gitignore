@@ -1,8 +1,11 @@
-echo *.pt > .gitignore
-echo __pycache__/ >> .gitignore
-echo *.pyc >> .gitignore
-echo .vscode/ >> .gitignore
-echo runs/ >> .gitignore
-echo *.onnx >> .gitignore
-echo *.tflite >> .gitignore
-echo Dockerfile_1 >> .gitignore
+(
+echo *.pt
+echo *.onnx
+echo *.tflite
+echo __pycache__/
+echo *.pyc
+echo .vscode/
+echo Dockerfile_1
+echo runs/
+echo .env
+) > .gitignore
