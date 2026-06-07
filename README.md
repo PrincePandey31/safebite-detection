@@ -69,7 +69,7 @@ To use the API programmatically:
 ```python
 import requests
 
-url = "https://YOUR_USERNAME-safebite-detection.hf.space/detect"
+url = "https://p-rince-safebite-detection.hf.space/detect"
 
 with open("kitchen_photo.jpg", "rb") as image:
     response = requests.post(
